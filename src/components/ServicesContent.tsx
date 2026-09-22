@@ -4,7 +4,7 @@ import { useEffect, useLayoutEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { bookingUrl, servicesImage } from "@/data/clinic";
 import {
-  formatPrice,
+  formatServicePrice,
   serviceCategories,
   type ServiceCategory,
   type ServiceItem,
@@ -21,7 +21,7 @@ function ServiceCard({ item }: { item: ServiceItem }) {
       <div className="service-card__head">
         <h3 className="service-card__name">{item.name[lang]}</h3>
         <span className={`service-card__price${isFree ? " service-card__price--free" : ""}`}>
-          {formatPrice(item.price, lang)}
+          {formatServicePrice(item, lang)}
         </span>
       </div>
       {item.duration ? (
