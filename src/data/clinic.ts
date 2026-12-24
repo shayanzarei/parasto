@@ -10,9 +10,9 @@ export const siteUrl = "https://pariskinclinic.nl";
 
 export const logo = {
   path: "/images/logo.png",
-  width: 646,
-  height: 466,
-  alt: "Pari Skin Clinic — Skin Aesthetics Laser",
+  width: 2580,
+  height: 2643,
+  alt: "Pari Skin Clinic — Aesthetics · Academy · Skin",
 } as const;
 
 export const heroImage = {

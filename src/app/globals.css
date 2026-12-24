@@ -185,7 +185,7 @@ input:focus-visible {
   display: inline-flex;
   align-items: center;
   line-height: 0;
-  height: 76px;
+  height: 104px;
 }
 .brand__mark img {
   width: auto;
@@ -240,8 +240,8 @@ input:focus-visible {
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 16px;
-  padding-top: 16px;
-  padding-bottom: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 .brand {
   grid-column: 2;
@@ -954,7 +954,7 @@ input:focus-visible {
   align-items: center;
 }
 .footer .brand__mark--footer {
-  height: 88px;
+  height: 120px;
   max-width: 100%;
   filter: brightness(0) invert(1);
 }
@@ -2014,7 +2014,7 @@ input:focus-visible {
 
 @media (max-width: 860px) {
   html {
-    scroll-padding-top: 72px;
+    scroll-padding-top: 120px;
   }
   .topbar__group:first-child {
     display: none;
@@ -2044,14 +2044,14 @@ input:focus-visible {
     min-width: 0;
   }
   .brand__mark {
-    height: 56px;
+    height: 72px;
     flex-shrink: 0;
   }
   .footer__top {
     padding: 52px 20px 36px;
   }
   .footer .brand__mark--footer {
-    height: 76px;
+    height: 96px;
   }
   .header__actions {
     grid-column: 3;
@@ -2320,8 +2320,11 @@ input:focus-visible {
   .footer__top {
     padding: 48px 24px 32px;
   }
+  .brand__mark {
+    height: 64px;
+  }
   .footer .brand__mark--footer {
-    height: 68px;
+    height: 88px;
   }
   .topbar__group {
     gap: 14px;
